@@ -1122,5 +1122,110 @@
     "src": "/wp-content/uploads/2026/11/Cocktail-party-effect-480x270.webp"
    }
   ]
+ },
+ "/wp-content/uploads/2026/12/Brain-training-exercises-workout.webp": {
+  "w": 1200,
+  "h": 675,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 576,
+    "src": "/wp-content/uploads/2026/12/Brain-training-exercises-workout-1024x576.webp"
+   },
+   {
+    "w": 768,
+    "h": 432,
+    "src": "/wp-content/uploads/2026/12/Brain-training-exercises-workout-768x432.webp"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "src": "/wp-content/uploads/2026/12/Brain-training-exercises-workout-480x270.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Near-and-far-transfer-diagram.webp": {
+  "w": 1200,
+  "h": 896,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 765,
+    "src": "/wp-content/uploads/2026/12/Near-and-far-transfer-diagram-1024x765.webp"
+   },
+   {
+    "w": 768,
+    "h": 573,
+    "src": "/wp-content/uploads/2026/12/Near-and-far-transfer-diagram-768x573.webp"
+   },
+   {
+    "w": 480,
+    "h": 358,
+    "src": "/wp-content/uploads/2026/12/Near-and-far-transfer-diagram-480x358.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/ACTIVE-trial-lasting-gains-chart.webp": {
+  "w": 1200,
+  "h": 896,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 765,
+    "src": "/wp-content/uploads/2026/12/ACTIVE-trial-lasting-gains-chart-1024x765.webp"
+   },
+   {
+    "w": 768,
+    "h": 573,
+    "src": "/wp-content/uploads/2026/12/ACTIVE-trial-lasting-gains-chart-768x573.webp"
+   },
+   {
+    "w": 480,
+    "h": 358,
+    "src": "/wp-content/uploads/2026/12/ACTIVE-trial-lasting-gains-chart-480x358.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Exercise-versus-brain-games.webp": {
+  "w": 1200,
+  "h": 896,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 765,
+    "src": "/wp-content/uploads/2026/12/Exercise-versus-brain-games-1024x765.webp"
+   },
+   {
+    "w": 768,
+    "h": 573,
+    "src": "/wp-content/uploads/2026/12/Exercise-versus-brain-games-768x573.webp"
+   },
+   {
+    "w": 480,
+    "h": 358,
+    "src": "/wp-content/uploads/2026/12/Exercise-versus-brain-games-480x358.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Weekly-brain-training-schedule.webp": {
+  "w": 1200,
+  "h": 896,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 765,
+    "src": "/wp-content/uploads/2026/12/Weekly-brain-training-schedule-1024x765.webp"
+   },
+   {
+    "w": 768,
+    "h": 573,
+    "src": "/wp-content/uploads/2026/12/Weekly-brain-training-schedule-768x573.webp"
+   },
+   {
+    "w": 480,
+    "h": 358,
+    "src": "/wp-content/uploads/2026/12/Weekly-brain-training-schedule-480x358.webp"
+   }
+  ]
  }
 }

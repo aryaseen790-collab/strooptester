@@ -61,6 +61,11 @@ for (const kind of ['posts', 'pages']) {
   const need = kind === 'posts' ? ['title', 'seoTitle', 'description', 'imageAlt', 'excerpt', 'keywords', 'summary'] : ['title', 'description'];
   for (const f of fs.readdirSync(path.join(content, kind)).filter((f) => f.endsWith('.md'))) {
     const en = fm(fs.readFileSync(path.join(content, kind, f), 'utf8'));
+    // An English article marked `englishOnly: true` is published in English first; its translations come later.
+    if (en.data.englishOnly === 'true') {
+      console.log(`Note: ${kind}/${f} is English only for now`);
+      continue;
+    }
     const want = shape(en.body);
     for (const code of CODES.filter((c) => c !== 'en')) {
       const file = path.join(content, 'i18n', code, kind, f);
