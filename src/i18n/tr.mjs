@@ -65,6 +65,10 @@ export default {
         name: 'Temel bilişsel yetenekler',
         description: 'Yürütücü işlevler, ketleme, çalışma belleği ve bunların arkasındaki beceriler.',
       },
+      'brain-health': {
+        name: 'Beyin sağlığı ve gelişim',
+        description: 'Araştırmaların antrenman, egzersiz, uyku ve dikkat ile hafızayı destekleyen diğer alışkanlıklar hakkında söyledikleri.',
+      },
     },
     inShort: 'Kısaca',
     onThisPage: 'Bu sayfada',

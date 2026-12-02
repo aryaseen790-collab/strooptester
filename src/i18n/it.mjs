@@ -65,6 +65,10 @@ export default {
         name: 'Abilità cognitive di base',
         description: 'Funzioni esecutive, inibizione, memoria di lavoro e le abilità che stanno alla base.',
       },
+      'brain-health': {
+        name: 'Salute del cervello e miglioramento',
+        description: 'Cosa dice la ricerca su allenamento, esercizio fisico, sonno e altre abitudini che sostengono attenzione e memoria.',
+      },
     },
     inShort: 'In breve',
     onThisPage: 'In questa pagina',

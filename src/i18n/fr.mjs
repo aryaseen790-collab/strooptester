@@ -65,6 +65,10 @@ export default {
         name: 'Capacités cognitives de base',
         description: 'Fonctions exécutives, inhibition, mémoire de travail et les compétences qui les sous-tendent.',
       },
+      'brain-health': {
+        name: 'Santé du cerveau et progrès',
+        description: 'Ce que dit la recherche sur l\'entraînement, l\'exercice, le sommeil et les autres habitudes qui soutiennent l\'attention et la mémoire.',
+      },
     },
     inShort: 'En bref',
     onThisPage: 'Sur cette page',

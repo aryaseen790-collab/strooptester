@@ -65,6 +65,10 @@ export default {
         name: '核心认知能力',
         description: '执行功能、抑制控制、工作记忆，以及在日常生活中支撑它们的各项能力，用通俗的语言讲清楚。',
       },
+      'brain-health': {
+        name: '大脑健康与提升',
+        description: '关于训练、运动、睡眠以及其他有助于注意力和记忆的习惯，研究告诉了我们什么。',
+      },
     },
     inShort: '要点',
     onThisPage: '本页内容',

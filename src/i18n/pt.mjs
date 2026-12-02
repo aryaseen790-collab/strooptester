@@ -65,6 +65,10 @@ export default {
         name: 'Habilidades cognitivas essenciais',
         description: 'Funções executivas, inibição, memória de trabalho e as habilidades por trás delas.',
       },
+      'brain-health': {
+        name: 'Saúde cerebral e melhoria',
+        description: 'O que a pesquisa diz sobre treino, exercício, sono e outros hábitos que ajudam a atenção e a memória.',
+      },
     },
     inShort: 'Em resumo',
     onThisPage: 'Nesta página',

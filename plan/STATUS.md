@@ -37,7 +37,7 @@ Updated by each scheduled run. Statuses: `planned` → `drafted` (draft and imag
 | 31 | 15 | Reaction Time Test: How Fast Is Your Brain? | /reaction-time-test |  | planned |
 | 32 | 20 | Executive Dysfunction: Signs, Causes and How It's Measured | /executive-dysfunction |  | planned |
 | 33 | 25 | Cognitive Flexibility: How Your Brain Switches Gears | /cognitive-flexibility |  | planned |
-| 34 | 29 | Brain Training Exercises That Actually Work (and Those That Don't) | /brain-training-exercises | /brain-training-exercises/ | published (English only) |
+| 34 | 29 | Brain Training Exercises That Actually Work (and Those That Don't) | /brain-training-exercises | /brain-training-exercises/ | published |
 | 35 | 37 | Cognitive Tests for Seniors: A Practical Guide | /cognitive-test-for-seniors |  | planned |
 | 36 | 42 | The Emotional Stroop Test: When Words Carry Feeling | /emotional-stroop-test |  | planned |
 | 37 | 49 | Cognitive Testing for Athletes: The Mental Edge | /cognitive-test-for-athletes |  | planned |

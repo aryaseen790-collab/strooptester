@@ -65,6 +65,10 @@ export default {
         name: '핵심 인지 능력',
         description: '실행 기능, 억제, 작업 기억, 그리고 그 바탕이 되는 기술에 대해 알아봅니다.',
       },
+      'brain-health': {
+        name: '뇌 건강과 향상',
+        description: '훈련, 운동, 수면 등 주의력과 기억을 돕는 습관에 대해 연구가 말해 주는 것.',
+      },
     },
     inShort: '요약',
     onThisPage: '이 페이지의 내용',

@@ -65,6 +65,10 @@ export default {
         name: 'Capacidades cognitivas básicas',
         description: 'Funciones ejecutivas, inhibición, memoria de trabajo y las habilidades que hay detrás.',
       },
+      'brain-health': {
+        name: 'Salud cerebral y mejora',
+        description: 'Lo que dice la investigación sobre el entrenamiento, el ejercicio, el sueño y otros hábitos que favorecen la atención y la memoria.',
+      },
     },
     inShort: 'En resumen',
     onThisPage: 'En esta página',

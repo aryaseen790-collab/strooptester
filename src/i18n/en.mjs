@@ -54,6 +54,7 @@ export default {
       'scores-interpretation': { name: 'Scores & Interpretation', description: "What the numbers on your Stroop results mean, what's typical, and how to compare your scores fairly over time." },
       'adhd-and-clinical-uses': { name: 'ADHD And Clinical Uses', description: 'How researchers and clinicians use Stroop tasks, and what an online test can and cannot tell you.' },
       'core-cognitive-abilities': { name: 'Core Cognitive Abilities', description: 'Executive function, inhibition, working memory and the everyday skills behind them.' },
+      'brain-health': { name: 'Brain Health & Improvement', description: 'What the research says about training, exercise, sleep and other habits that support attention and memory.' },
     },
     inShort: 'In short',
     onThisPage: 'On this page',
