@@ -65,6 +65,10 @@ export default {
         name: 'Základní kognitivní schopnosti',
         description: 'Exekutivní funkce, inhibice, pracovní paměť a dovednosti, které za nimi stojí.',
       },
+      'brain-health': {
+        name: 'Zdraví mozku a zlepšování',
+        description: 'Co říká výzkum o tréninku, pohybu, spánku a dalších návycích, které podporují pozornost a paměť.',
+      },
     },
     inShort: 'Ve zkratce',
     onThisPage: 'Na této stránce',

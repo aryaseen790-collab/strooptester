@@ -65,6 +65,10 @@ export default {
         name: 'Osnovne kognitivne sposobnosti',
         description: 'Izvršne funkcije, inhibicija, radno pamćenje i vještine koje stoje iza njih.',
       },
+      'brain-health': {
+        name: 'Zdravlje mozga i napredak',
+        description: 'Što istraživanja kažu o treningu, tjelovježbi, snu i drugim navikama koje podupiru pažnju i pamćenje.',
+      },
     },
     inShort: 'Ukratko',
     onThisPage: 'Na ovoj stranici',

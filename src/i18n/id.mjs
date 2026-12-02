@@ -65,6 +65,10 @@ export default {
         name: 'Kemampuan kognitif inti',
         description: 'Fungsi eksekutif, inhibisi, memori kerja, dan keterampilan sehari-hari di baliknya.',
       },
+      'brain-health': {
+        name: 'Kesehatan dan peningkatan otak',
+        description: 'Apa kata penelitian tentang latihan, olahraga, tidur, dan kebiasaan lain yang mendukung perhatian dan ingatan.',
+      },
     },
     inShort: 'Singkatnya',
     onThisPage: 'Di halaman ini',

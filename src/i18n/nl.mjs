@@ -65,6 +65,10 @@ export default {
         name: 'Cognitieve basisvaardigheden',
         description: 'Executieve functies, remming, werkgeheugen en de vaardigheden die erachter zitten.',
       },
+      'brain-health': {
+        name: 'Breingezondheid en verbetering',
+        description: 'Wat onderzoek zegt over training, beweging, slaap en andere gewoonten die aandacht en geheugen ondersteunen.',
+      },
     },
     inShort: 'In het kort',
     onThisPage: 'Op deze pagina',

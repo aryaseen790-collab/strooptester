@@ -65,6 +65,10 @@ export default {
         name: 'Podstawowe zdolności poznawcze',
         description: 'Funkcje wykonawcze, hamowanie, pamięć robocza i umiejętności, które za nimi stoją.',
       },
+      'brain-health': {
+        name: 'Zdrowie mózgu i rozwój',
+        description: 'Co mówią badania o treningu, ruchu, śnie i innych nawykach, które wspierają uwagę i pamięć.',
+      },
     },
     inShort: 'W skrócie',
     onThisPage: 'Na tej stronie',

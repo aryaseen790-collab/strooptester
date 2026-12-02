@@ -65,6 +65,10 @@ export default {
         name: 'Kognitive Grundfähigkeiten',
         description: 'Exekutive Funktionen, Hemmung, Arbeitsgedächtnis und die Fähigkeiten, die dahinterstehen.',
       },
+      'brain-health': {
+        name: 'Gehirngesundheit und Training',
+        description: 'Was die Forschung über Training, Bewegung, Schlaf und andere Gewohnheiten sagt, die Aufmerksamkeit und Gedächtnis unterstützen.',
+      },
     },
     inShort: 'Kurz gesagt',
     onThisPage: 'Auf dieser Seite',

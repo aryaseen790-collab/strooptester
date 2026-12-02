@@ -65,6 +65,10 @@ export default {
         name: 'Alapvető kognitív képességek',
         description: 'Végrehajtó funkciók, gátlás, munkamemória és a mögöttük álló mindennapi készségek.',
       },
+      'brain-health': {
+        name: 'Agyegészség és fejlesztés',
+        description: 'Mit mond a kutatás az edzésről, a mozgásról, az alvásról és más szokásokról, amelyek a figyelmet és a memóriát segítik.',
+      },
     },
     inShort: 'Röviden',
     onThisPage: 'Ezen az oldalon',

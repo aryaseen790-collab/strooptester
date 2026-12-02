@@ -65,6 +65,10 @@ export default {
         name: 'Grundläggande kognitiva förmågor',
         description: 'Exekutiva funktioner, hämning, arbetsminne och de vardagliga förmågorna bakom dem.',
       },
+      'brain-health': {
+        name: 'Hjärnhälsa och förbättring',
+        description: 'Vad forskningen säger om träning, motion, sömn och andra vanor som stöder uppmärksamhet och minne.',
+      },
     },
     inShort: 'Kort sagt',
     onThisPage: 'På den här sidan',
