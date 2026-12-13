@@ -279,7 +279,10 @@ function postPage(p, posts, version, ctx) {
   });
 }
 
-function listingPage({ L, pathName, title, heading, intro, posts, version, crumbs, ctx }) {
+// Categories with fewer posts than this are noindexed and left out of the sitemap.
+const MIN_CATEGORY_POSTS = 4;
+
+function listingPage({ L, pathName, title, heading, intro, posts, version, crumbs, ctx, noindex = false }) {
   const lp = (x) => prefix(L) + x;
   const body = `
 <div class="wrap">
@@ -297,6 +300,7 @@ function listingPage({ L, pathName, title, heading, intro, posts, version, crumb
     title,
     description: intro,
     nav: 'blog',
+    noindex,
     version,
     body,
     schema: graph(
@@ -390,12 +394,17 @@ function build() {
       const list = posts.filter((p) => p.category === slug);
       const name = catName(L, slug);
       const pathName = `/category/${slug}/`;
+      // A category with only a post or two is a near-empty list page, which search engines and
+      // ad reviewers treat as thin content. Keep it working for visitors, but out of the index
+      // and the sitemap until it has enough posts to be useful on its own.
+      const thin = list.length < MIN_CATEGORY_POSTS;
       out(pathName, listingPage({
         L, pathName, title: fill(B.categoryTitle, { name }), heading: name,
         intro: B.categories[slug]?.description || site.categories[slug].description,
         posts: list, version, ctx, crumbs: [[B.home, '/'], [B.blog, '/blog/'], [name, pathName]],
+        noindex: thin,
       }));
-      add(L, pathName, list[0].updated || list[0].date, '0.5', 'category');
+      if (!thin) add(L, pathName, list[0].updated || list[0].date, '0.5', 'category');
     }
 
   }
