@@ -1227,5 +1227,89 @@
     "src": "/wp-content/uploads/2026/12/Weekly-brain-training-schedule-480x358.webp"
    }
   ]
+ },
+ "/wp-content/uploads/2026/12/Reaction-time-by-age-hero.webp": {
+  "w": 1248,
+  "h": 832,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 683,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-hero-1024x683.webp"
+   },
+   {
+    "w": 768,
+    "h": 512,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-hero-768x512.webp"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-hero-480x320.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Reaction-time-by-age-chart.webp": {
+  "w": 1248,
+  "h": 832,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 683,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-chart-1024x683.webp"
+   },
+   {
+    "w": 768,
+    "h": 512,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-chart-768x512.webp"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-by-age-chart-480x320.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Reaction-time-milliseconds-scale.webp": {
+  "w": 1248,
+  "h": 832,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 683,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-milliseconds-scale-1024x683.webp"
+   },
+   {
+    "w": 768,
+    "h": 512,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-milliseconds-scale-768x512.webp"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/wp-content/uploads/2026/12/Reaction-time-milliseconds-scale-480x320.webp"
+   }
+  ]
+ },
+ "/wp-content/uploads/2026/12/Tired-reaction-time-late-night.webp": {
+  "w": 1248,
+  "h": 832,
+  "variants": [
+   {
+    "w": 1024,
+    "h": 683,
+    "src": "/wp-content/uploads/2026/12/Tired-reaction-time-late-night-1024x683.webp"
+   },
+   {
+    "w": 768,
+    "h": 512,
+    "src": "/wp-content/uploads/2026/12/Tired-reaction-time-late-night-768x512.webp"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/wp-content/uploads/2026/12/Tired-reaction-time-late-night-480x320.webp"
+   }
+  ]
  }
 }

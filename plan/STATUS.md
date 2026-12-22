@@ -16,7 +16,7 @@ Updated by each scheduled run. Statuses: `planned` → `drafted` (draft and imag
 | 10 | 22 | Selective Attention: How Your Brain Filters Distractions | /selective-attention | /selective-attention/ | published |
 | 11 | 3 | Stroop Test Examples: Congruent, Incongruent & Neutral Trials | /stroop-test-examples |  | planned |
 | 12 | 8 | What Causes the Stroop Effect? The Neuroscience of Interference | /what-causes-the-stroop-effect |  | planned |
-| 13 | 13 | What Is a Normal Reaction Time by Age? | /average-reaction-time-by-age |  | drafted |
+| 13 | 13 | What Is a Normal Reaction Time by Age? | /average-reaction-time-by-age | /average-reaction-time-by-age/ | published |
 | 14 | 18 | The Stroop Test in Traumatic Brain Injury (TBI) Assessment | /stroop-test-tbi |  | planned |
 | 15 | 23 | Processing Speed: What It Is and Why It Matters | /processing-speed |  | planned |
 | 16 | 27 | How to Improve Your Focus: Science-Backed Strategies | /how-to-improve-focus |  | planned |

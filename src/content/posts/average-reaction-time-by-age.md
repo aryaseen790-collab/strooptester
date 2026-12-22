@@ -5,6 +5,7 @@ description: Average reaction time by age, from children to over-65s. What the l
 date: 2026-12-22
 updated: 2026-12-22
 category: scores-interpretation
+englishOnly: true
 image: /wp-content/uploads/2026/12/Reaction-time-by-age-hero.webp
 imageAlt: Finger about to press key in reaction test
 excerpt: Most adults react to a simple light in about a quarter of a second. Age changes that less than people think, at least until you have to make a choice.
