@@ -26,7 +26,7 @@ Sve se izračunava u tvom pregledniku. Tvoji odgovori nikada ne stižu na naše 
 
 ## Urednička načela
 
-Članke piše i provjerava urednički tim Stroop Testera. Ne predstavljamo ih kao liječnički savjet, ali se jako trudimo da znanost bude točno prikazana:
+Članke piše [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), farmaceut (Pharm.D) koji vodi ovu stranicu. Ne predstavljamo ih kao liječnički savjet, ali se jako trudimo da znanost bude točno prikazana:
 
 - Činjenične tvrdnje provjeravamo u izvornim istraživanjima ili pouzdanim izvorima poput CDC-a, NIMH-a, Američkog psihijatrijskog udruženja i recenziranih preglednih radova. Ključne radove navodimo u tekstu kako bi ih mogao pronaći.
 - Kada su dokazi podijeljeni, kao kod Stroopova testa i ADHD-a, to i kažemo.

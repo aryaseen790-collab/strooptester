@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Vyzkoušejte si to.',
     tryText: 'Bezplatný test trvá asi dvě minuty a hned vám ukáže vaše skóre interference.',
     tryBtn: 'Spustit test',
-    byline: 'Napsal <a href="/about/">redakční tým Stroop Tester</a>',
+    byline: 'Autor: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Publikováno {date}',
     updated: 'Aktualizováno {date}',
     lastUpdated: 'Naposledy aktualizováno {date}',

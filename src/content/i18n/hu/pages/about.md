@@ -26,7 +26,7 @@ Mindent a böngésződ számol ki. A válaszaid soha nem jutnak el a szervereink
 
 ## Szerkesztési elveink
 
-A cikkeket a Stroop Tester szerkesztősége írja és ellenőrzi. Nem orvosi tanácsként adjuk közre őket, de nagyon igyekszünk, hogy a tudomány pontosan jelenjen meg:
+A cikkeket [Abdul Rehman Yasin](/author/abdul-rehman-yasin/) írja, gyógyszerész (Pharm.D), aki ezt az oldalt működteti. Nem orvosi tanácsként adjuk közre őket, de nagyon igyekszünk, hogy a tudomány pontosan jelenjen meg:
 
 - A tényállításokat eredeti kutatásokkal vagy megbízható forrásokkal ellenőrizzük, például a CDC, a NIMH, az Amerikai Pszichiátriai Társaság és lektorált összefoglaló tanulmányok alapján. A fontos tanulmányokat a szövegben megnevezzük, hogy utánanézhess.
 - Ha a bizonyítékok vegyesek, mint a Stroop-teszt és az ADHD esetében, ezt kimondjuk.

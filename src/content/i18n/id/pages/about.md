@@ -26,7 +26,7 @@ Semuanya dihitung di browser Anda. Jawaban Anda tidak pernah sampai ke server ka
 
 ## Standar editorial
 
-Artikel ditulis dan ditinjau oleh tim editorial Stroop Tester. Kami tidak menyajikannya sebagai nasihat medis, tetapi kami berusaha keras agar sainsnya benar:
+Artikel ditulis oleh [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), apoteker (Pharm.D) yang mengelola situs ini. Kami tidak menyajikannya sebagai nasihat medis, tetapi kami berusaha keras agar sainsnya benar:
 
 - Klaim faktual diperiksa terhadap riset asli atau sumber tepercaya seperti CDC, NIMH, American Psychiatric Association, dan tinjauan ilmiah yang telah ditelaah sejawat. Makalah penting disebutkan dalam teks agar Anda bisa mencarinya.
 - Ketika buktinya beragam, seperti pada tes Stroop dan ADHD, kami mengatakannya.

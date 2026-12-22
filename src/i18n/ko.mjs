@@ -75,7 +75,7 @@ export default {
     tryTitle: '직접 해 보세요.',
     tryText: '무료 검사는 약 2분이 걸리며 간섭 점수를 바로 알려 줍니다.',
     tryBtn: '검사 시작',
-    byline: '<a href="/about/">Stroop Tester 편집팀</a>',
+    byline: '글쓴이: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: '게시일: {date}',
     updated: '수정일: {date}',
     lastUpdated: '최종 수정일: {date}',

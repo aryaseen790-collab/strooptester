@@ -61,7 +61,7 @@ export default {
     tryTitle: 'Try it yourself.',
     tryText: 'The free test takes about two minutes and gives you your interference score straight away.',
     tryBtn: 'Start the test',
-    byline: 'By the <a href="/about/">Stroop Tester editorial team</a>',
+    byline: 'By <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Published {date}',
     updated: 'Updated {date}',
     lastUpdated: 'Last updated {date}',

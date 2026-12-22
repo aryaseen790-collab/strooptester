@@ -75,7 +75,7 @@ export default {
     tryTitle: '自分で試してみましょう。',
     tryText: '無料のテストは約2分で、干渉スコアがすぐにわかります。',
     tryBtn: 'テストを始める',
-    byline: '<a href="/about/">Stroop Tester編集チーム</a>',
+    byline: '著者：<a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: '公開日：{date}',
     updated: '更新日：{date}',
     lastUpdated: '最終更新日：{date}',

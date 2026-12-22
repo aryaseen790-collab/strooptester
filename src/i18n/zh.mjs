@@ -75,7 +75,7 @@ export default {
     tryTitle: '亲自试一试。',
     tryText: '免费测试大约需要两分钟，马上就能得到你的干扰分数。',
     tryBtn: '开始测试',
-    byline: '作者：<a href="/about/">Stroop Tester 编辑团队</a>',
+    byline: '作者：<a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: '发布于 {date}',
     updated: '更新于 {date}',
     lastUpdated: '最后更新：{date}',

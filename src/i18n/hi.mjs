@@ -75,7 +75,7 @@ export default {
     tryTitle: 'खुद आज़माएँ।',
     tryText: 'मुफ़्त टेस्ट में लगभग दो मिनट लगते हैं और आपका इंटरफ़ेरेंस स्कोर तुरंत मिल जाता है।',
     tryBtn: 'टेस्ट शुरू करें',
-    byline: '<a href="/about/">स्ट्रूप टेस्टर संपादकीय टीम</a> द्वारा',
+    byline: '<a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a> द्वारा',
     published: 'प्रकाशित: {date}',
     updated: 'अपडेट: {date}',
     lastUpdated: 'आखिरी अपडेट: {date}',

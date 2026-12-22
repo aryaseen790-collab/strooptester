@@ -26,7 +26,7 @@ Alles wordt in je browser berekend. Je antwoorden bereiken nooit onze servers. W
 
 ## Redactionele richtlijnen
 
-De artikelen worden geschreven en nagekeken door de redactie van Stroop Tester. We brengen ze niet als medisch advies, maar we doen ons best om de wetenschap juist weer te geven:
+De artikelen worden geschreven door [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), apotheker (Pharm.D) en beheerder van deze site. We brengen ze niet als medisch advies, maar we doen ons best om de wetenschap juist weer te geven:
 
 - Feitelijke beweringen worden gecontroleerd aan de hand van oorspronkelijk onderzoek of betrouwbare bronnen zoals de CDC, het NIMH, de American Psychiatric Association en wetenschappelijke overzichtsartikelen met peer review. Belangrijke studies worden in de tekst genoemd zodat je ze kunt opzoeken.
 - Als het bewijs gemengd is, zoals bij de Stroop-test en ADHD, zeggen we dat.

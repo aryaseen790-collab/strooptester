@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Kendiniz deneyin.',
     tryText: 'Ücretsiz test yaklaşık iki dakika sürer ve interferans puanınızı hemen gösterir.',
     tryBtn: 'Teste başla',
-    byline: '<a href="/about/">Stroop Tester editör ekibi</a> tarafından',
+    byline: '<a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a> tarafından',
     published: 'Yayın tarihi: {date}',
     updated: 'Güncellendi: {date}',
     lastUpdated: 'Son güncelleme: {date}',

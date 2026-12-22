@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Попробуйте сами.',
     tryText: 'Бесплатный тест занимает около двух минут и сразу показывает ваш показатель интерференции.',
     tryBtn: 'Начать тест',
-    byline: 'Автор: <a href="/about/">редакция Stroop Tester</a>',
+    byline: 'Автор: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Опубликовано {date}',
     updated: 'Обновлено {date}',
     lastUpdated: 'Последнее обновление: {date}',

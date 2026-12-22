@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Isprobaj sam.',
     tryText: 'Besplatni test traje oko dvije minute i odmah ti daje tvoj rezultat interferencije.',
     tryBtn: 'Pokreni test',
-    byline: 'Napisao <a href="/about/">urednički tim Stroop Testera</a>',
+    byline: 'Autor: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Objavljeno {date}',
     updated: 'Ažurirano {date}',
     lastUpdated: 'Zadnje ažuriranje: {date}',

@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Testa själv.',
     tryText: 'Det kostnadsfria testet tar ungefär två minuter och ger dig ditt interferensvärde direkt.',
     tryBtn: 'Starta testet',
-    byline: 'Av <a href="/about/">redaktionen på Stroop Tester</a>',
+    byline: 'Av <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Publicerad {date}',
     updated: 'Uppdaterad {date}',
     lastUpdated: 'Senast uppdaterad {date}',

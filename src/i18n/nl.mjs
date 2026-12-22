@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Probeer het zelf.',
     tryText: 'De gratis test duurt ongeveer twee minuten en geeft je meteen je interferentiescore.',
     tryBtn: 'Start de test',
-    byline: 'Door de <a href="/about/">redactie van Stroop Tester</a>',
+    byline: 'Door <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Gepubliceerd op {date}',
     updated: 'Bijgewerkt op {date}',
     lastUpdated: 'Laatst bijgewerkt: {date}',

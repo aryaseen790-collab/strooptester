@@ -26,7 +26,7 @@ Wszystko jest liczone w twojej przeglądarce. Twoje odpowiedzi nigdy nie trafiaj
 
 ## Zasady redakcyjne
 
-Artykuły pisze i sprawdza zespół redakcyjny Stroop Tester. Nie przedstawiamy ich jako porad medycznych, ale bardzo dbamy o to, by nauka była przedstawiona poprawnie:
+Artykuły pisze [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), farmaceuta (Pharm.D), który prowadzi tę stronę. Nie przedstawiamy ich jako porad medycznych, ale bardzo dbamy o to, by nauka była przedstawiona poprawnie:
 
 - Twierdzenia faktyczne sprawdzamy w badaniach źródłowych lub w wiarygodnych źródłach, takich jak CDC, NIMH, Amerykańskie Towarzystwo Psychiatryczne i recenzowane przeglądy naukowe. Kluczowe prace wymieniamy w tekście, żebyś mógł je znaleźć.
 - Gdy dowody są niejednoznaczne, jak w przypadku testu Stroopa i ADHD, mówimy o tym.

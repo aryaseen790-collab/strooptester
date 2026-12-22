@@ -26,7 +26,7 @@ Alles wird in deinem Browser berechnet. Deine Antworten erreichen nie unsere Ser
 
 ## Redaktionelle Grundsätze
 
-Die Artikel werden vom Redaktionsteam von Stroop Tester geschrieben und geprüft. Wir stellen sie nicht als medizinischen Rat dar, geben uns aber große Mühe, die Wissenschaft richtig wiederzugeben:
+Die Artikel schreibt [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), Apotheker (Pharm.D), der diese Website betreibt. Wir stellen sie nicht als medizinischen Rat dar, geben uns aber große Mühe, die Wissenschaft richtig wiederzugeben:
 
 - Sachaussagen werden an Originalstudien oder seriösen Quellen wie den CDC, dem NIMH, der American Psychiatric Association und begutachteten Übersichtsarbeiten geprüft. Wichtige Studien werden im Text genannt, damit du sie nachschlagen kannst.
 - Wenn die Beweislage gemischt ist, wie beim Stroop-Test und ADHS, sagen wir das.

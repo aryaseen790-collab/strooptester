@@ -26,7 +26,7 @@ Her şey tarayıcınızda hesaplanır. Yanıtlarınız asla sunucularımıza ula
 
 ## Yayın ilkeleri
 
-Yazılar Stroop Tester editör ekibi tarafından yazılır ve gözden geçirilir. Onları tıbbi tavsiye olarak sunmayız, ancak bilimi doğru aktarmak için çok çalışırız:
+Yazıları bu siteyi yöneten eczacı (Pharm.D) [Abdul Rehman Yasin](/author/abdul-rehman-yasin/) yazar. Onları tıbbi tavsiye olarak sunmayız, ancak bilimi doğru aktarmak için çok çalışırız:
 
 - Olgusal iddialar özgün araştırmalarla ya da CDC, NIMH, Amerikan Psikiyatri Birliği ve hakemli derlemeler gibi güvenilir kaynaklarla karşılaştırılır. Önemli çalışmaların adı metinde geçer, böylece onları bulabilirsiniz.
 - Stroop testi ve DEHB'de olduğu gibi kanıtlar karışık olduğunda bunu söyleriz.

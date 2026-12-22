@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Probier es selbst.',
     tryText: 'Der kostenlose Test dauert etwa zwei Minuten und zeigt dir sofort deinen Interferenzwert.',
     tryBtn: 'Test starten',
-    byline: 'Vom <a href="/about/">Redaktionsteam von Stroop Tester</a>',
+    byline: 'Von <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Veröffentlicht am {date}',
     updated: 'Aktualisiert am {date}',
     lastUpdated: 'Zuletzt aktualisiert am {date}',

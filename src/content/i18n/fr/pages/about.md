@@ -26,7 +26,7 @@ Tout est calculé dans votre navigateur. Vos réponses n’atteignent jamais nos
 
 ## Charte éditoriale
 
-Les articles sont rédigés et relus par l’équipe éditoriale de Stroop Tester. Nous ne les présentons pas comme des avis médicaux, mais nous travaillons dur pour que la science soit exacte :
+Les articles sont rédigés par [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), pharmacien (Pharm.D) qui gère ce site. Nous ne les présentons pas comme des avis médicaux, mais nous travaillons dur pour que la science soit exacte :
 
 - Les affirmations factuelles sont vérifiées dans la recherche originale ou auprès de sources reconnues comme les CDC, le NIMH, l’Association américaine de psychiatrie et des revues scientifiques à comité de lecture. Les études clés sont citées dans le texte pour que vous puissiez les retrouver.
 - Quand les données sont contradictoires, comme pour le test de Stroop et le TDAH, nous le disons.

@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Sprawdź sam.',
     tryText: 'Darmowy test trwa około dwóch minut i od razu pokazuje twój wynik interferencji.',
     tryBtn: 'Rozpocznij test',
-    byline: 'Autor: <a href="/about/">zespół redakcyjny Stroop Tester</a>',
+    byline: 'Autor: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Opublikowano {date}',
     updated: 'Zaktualizowano {date}',
     lastUpdated: 'Ostatnia aktualizacja: {date}',

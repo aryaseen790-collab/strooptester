@@ -1930,3 +1930,6 @@ figcaption {
 :lang(hi) * {
   letter-spacing: 0 !important;
 }
+
+/* Author profile */
+.author-photo { display: block; width: 128px; height: 128px; border-radius: 50%; object-fit: cover; margin: 8px 0 16px; }

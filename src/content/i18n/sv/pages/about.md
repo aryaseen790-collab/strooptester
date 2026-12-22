@@ -26,7 +26,7 @@ Allt räknas ut i din webbläsare. Dina svar når aldrig våra servrar. Vill du 
 
 ## Redaktionella riktlinjer
 
-Artiklarna skrivs och granskas av redaktionen på Stroop Tester. Vi presenterar dem inte som medicinska råd, men vi anstränger oss för att få vetenskapen rätt:
+Artiklarna skrivs av [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), farmaceut (Pharm.D) som driver webbplatsen. Vi presenterar dem inte som medicinska råd, men vi anstränger oss för att få vetenskapen rätt:
 
 - Faktapåståenden kontrolleras mot originalforskning eller pålitliga källor som CDC, NIMH, American Psychiatric Association och referentgranskade översikter. Viktiga studier nämns i texten så att du kan leta upp dem.
 - När forskningsläget är oklart, som för Stroop-testet och ADHD, säger vi det.

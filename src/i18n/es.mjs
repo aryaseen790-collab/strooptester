@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Pruébalo tú mismo.',
     tryText: 'El test gratuito dura unos dos minutos y te da tu puntuación de interferencia al momento.',
     tryBtn: 'Empezar el test',
-    byline: 'Por el <a href="/about/">equipo editorial de Stroop Tester</a>',
+    byline: 'Por <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Publicado el {date}',
     updated: 'Actualizado el {date}',
     lastUpdated: 'Última actualización: {date}',

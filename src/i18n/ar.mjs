@@ -75,7 +75,7 @@ export default {
     tryTitle: 'جرّبه بنفسك.',
     tryText: 'يستغرق الاختبار المجاني نحو دقيقتين ويعطيك درجة التداخل فورًا.',
     tryBtn: 'ابدأ الاختبار',
-    byline: 'بقلم <a href="/about/">فريق تحرير Stroop Tester</a>',
+    byline: 'بقلم <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'نُشر في {date}',
     updated: 'حُدّث في {date}',
     lastUpdated: 'آخر تحديث: {date}',

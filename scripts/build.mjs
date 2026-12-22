@@ -128,6 +128,24 @@ const org = {
   email: site.contactEmail,
 };
 const website = { '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: `${site.url}/`, publisher: { '@id': `${site.url}/#org` }, inLanguage: 'en' };
+// The site's author. One person, English profile page, linked from every byline.
+const AUTHOR_SLUG = 'abdul-rehman-yasin';
+const AUTHOR_PATH = `/author/${AUTHOR_SLUG}/`;
+const authorSrc = frontMatter(fs.readFileSync(path.join(SRC, `content/author/${AUTHOR_SLUG}.md`), 'utf8'), `${AUTHOR_SLUG}.md`);
+const author = authorSrc.data;
+const person = {
+  '@type': 'Person',
+  '@id': `${site.url}${AUTHOR_PATH}#person`,
+  name: author.name,
+  url: site.url + AUTHOR_PATH,
+  image: site.url + author.photoJpg,
+  jobTitle: author.jobTitle,
+  honorificSuffix: 'Pharm.D',
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Bahauddin Zakariya University' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Multan', addressRegion: 'Punjab', addressCountry: 'PK' },
+  knowsAbout: ['Pharmacy', 'Public health', 'Stroop test', 'Website development', 'Search engine optimization'],
+  sameAs: [author.linkedin],
+};
 const graph = (...nodes) => [{ '@context': 'https://schema.org', '@graph': [org, website, ...nodes] }];
 const breadcrumbs = (items) => ({
   '@type': 'BreadcrumbList',
@@ -245,7 +263,7 @@ function postPage(p, posts, version, ctx) {
     image: site.url + p.image,
     datePublished: p.date,
     dateModified: p.updated || p.date,
-    author: { '@id': `${site.url}/#org` },
+    author: { '@type': 'Person', '@id': person['@id'], name: person.name, url: person.url },
     publisher: { '@id': `${site.url}/#org` },
     mainEntityOfPage: site.url + lp(p.path),
     articleSection: cat,
@@ -326,6 +344,33 @@ function simplePage(pg, version, ctx) {
   });
 }
 
+function authorPage(posts, version, ctx) {
+  const { html } = renderMarkdown(authorSrc.body, EN);
+  const body = `<div class="wrap"><header class="article-head author-head">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">${EN.blog.home}</a></li><li><a href="${AUTHOR_PATH}">${esc(author.name)}</a></li></ol></nav>
+  <img class="author-photo" src="${author.photo}" width="224" height="224" alt="Portrait of ${esc(author.name)}" fetchpriority="high">
+  <h1>${esc(author.name)}</h1>
+  <p class="meta">${esc(author.jobTitle)} · Multan, Pakistan · <a href="${author.linkedin}" rel="me noopener">LinkedIn</a></p>
+</header>
+<div class="prose article__body">${html}</div>
+<h2 style="margin-top:48px">Articles by ${esc(author.name)}</h2>
+<div class="post-grid" style="margin-bottom:64px">${posts.map((p) => postCard(p, EN, 'h3')).join('')}</div></div>`;
+  return page({
+    L: EN,
+    path: AUTHOR_PATH,
+    alternates: ctx.alternates(AUTHOR_PATH),
+    title: author.seoTitle,
+    description: author.description,
+    nav: 'about-page',
+    version,
+    body,
+    schema: graph(
+      { '@type': 'ProfilePage', name: author.seoTitle, url: site.url + AUTHOR_PATH, dateModified: author.updated, inLanguage: 'en', mainEntity: person },
+      breadcrumbs([[EN.blog.home, '/'], [author.name, AUTHOR_PATH]]),
+    ),
+  });
+}
+
 const redirectPage = (to) =>
   `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${site.url}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p>This page has moved to <a href="${to}">${to}</a>.</p></body></html>`;
 
@@ -353,6 +398,7 @@ function build() {
     const pages = loadPages(L);
     const cats = Object.keys(site.categories).filter((c) => posts.some((p) => p.category === c));
     const available = new Set(['/', ...posts.map((p) => p.path), ...pages.map((p) => p.path), ...(posts.length ? ['/blog/'] : []), ...cats.map((c) => `/category/${c}/`)]);
+    if (L.code === 'en') available.add(AUTHOR_PATH);
     return { L, posts, pages, cats, available };
   });
   const ctx = {
@@ -384,6 +430,10 @@ function build() {
     for (const pg of pages) {
       out(pg.path, simplePage(pg, version, ctx));
       add(L, pg.path, pg.data.updated, '0.3', 'page');
+    }
+    if (L.code === 'en') {
+      out(AUTHOR_PATH, authorPage(posts, version, ctx));
+      add(L, AUTHOR_PATH, author.updated, '0.4', 'page');
     }
     if (!posts.length) continue;
 
@@ -528,6 +578,7 @@ ${byCat}
 ## About
 
 - [About and editorial standards](${site.url}/about/): who runs the site, how the test works and what it does not claim.
+- [About the author](${site.url}${AUTHOR_PATH}): Abdul Rehman Yasin, pharmacist (Pharm.D), who writes the articles.
 - [Privacy policy](${site.url}/privacy-policy/): test answers never leave the device; analytics only with consent.
 - [Contact](${site.url}/contact/)
 

@@ -75,7 +75,7 @@ export default {
     tryTitle: 'خودتان امتحان کنید.',
     tryText: 'آزمون رایگان حدود دو دقیقه طول می‌کشد و نمره تداخل شما را بلافاصله نشان می‌دهد.',
     tryBtn: 'شروع آزمون',
-    byline: 'نوشته <a href="/about/">تیم تحریریه Stroop Tester</a>',
+    byline: 'نوشته <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'منتشرشده در {date}',
     updated: 'به‌روزشده در {date}',
     lastUpdated: 'آخرین به‌روزرسانی: {date}',

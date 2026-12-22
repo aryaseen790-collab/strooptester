@@ -26,7 +26,7 @@ Tutto viene calcolato nel tuo browser. Le tue risposte non arrivano mai ai nostr
 
 ## Principi editoriali
 
-Gli articoli sono scritti e rivisti dalla redazione di Stroop Tester. Non li presentiamo come consigli medici, ma ci impegniamo molto perché la scienza sia corretta:
+Gli articoli sono scritti da [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), farmacista (Pharm.D) che gestisce questo sito. Non li presentiamo come consigli medici, ma ci impegniamo molto perché la scienza sia corretta:
 
 - Le affermazioni sui fatti sono verificate sulla ricerca originale o su fonti autorevoli come i CDC, il NIMH, l’American Psychiatric Association e revisioni scientifiche sottoposte a revisione paritaria. Gli studi principali sono citati nel testo, così puoi cercarli.
 - Quando le prove sono contrastanti, come per il test di Stroop e l’ADHD, lo diciamo.

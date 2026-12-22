@@ -1,7 +1,7 @@
 ---
 title: About Stroop Tester
 description: Who runs Stroop Tester, how the test and articles are made, where our facts come from, and what this site is and isn't for.
-updated: 2026-10-26
+updated: 2026-12-22
 nav: about-page
 schemaType: AboutPage
 ---
@@ -29,7 +29,7 @@ Everything is worked out in your browser. Your answers never reach our servers. 
 
 ## Editorial standards
 
-Articles are written and reviewed by the Stroop Tester editorial team. We don't present them as medical advice, but we do work hard to get the science right:
+Articles are written by [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), a pharmacist (Pharm.D) who runs this site. We don't present them as medical advice, but we do work hard to get the science right:
 
 - Factual claims are checked against primary research or reputable sources such as the CDC, NIMH, the American Psychiatric Association and peer-reviewed reviews. Key papers are named in the text so you can look them up.
 - When the evidence is mixed, as it is for the Stroop test and ADHD, we say so.

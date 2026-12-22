@@ -26,7 +26,7 @@ Vše se počítá ve vašem prohlížeči. Vaše odpovědi se nikdy nedostanou n
 
 ## Redakční zásady
 
-Články píše a kontroluje redakční tým Stroop Testeru. Nepředkládáme je jako lékařskou radu, ale velmi se snažíme, aby věda byla podaná správně:
+Články píše [Abdul Rehman Yasin](/author/abdul-rehman-yasin/), farmaceut (Pharm.D), který tento web provozuje. Nepředkládáme je jako lékařskou radu, ale velmi se snažíme, aby věda byla podaná správně:
 
 - Faktická tvrzení ověřujeme v původním výzkumu nebo v důvěryhodných zdrojích, jako jsou CDC, NIMH, Americká psychiatrická asociace a recenzované přehledové studie. Klíčové práce uvádíme v textu, abyste si je mohli dohledat.
 - Když jsou důkazy nejednoznačné, jako u Stroopova testu a ADHD, řekneme to.

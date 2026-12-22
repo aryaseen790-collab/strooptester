@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Coba sendiri.',
     tryText: 'Tes gratis ini memakan waktu sekitar dua menit dan langsung memberi skor interferensi Anda.',
     tryBtn: 'Mulai tes',
-    byline: 'Oleh <a href="/about/">tim editorial Stroop Tester</a>',
+    byline: 'Oleh <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Terbit {date}',
     updated: 'Diperbarui {date}',
     lastUpdated: 'Terakhir diperbarui {date}',

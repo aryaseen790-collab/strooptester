@@ -75,7 +75,7 @@ export default {
     tryTitle: 'Próbáld ki te is.',
     tryText: 'Az ingyenes teszt körülbelül két perc, és azonnal megkapod az interferenciaértékedet.',
     tryBtn: 'Teszt indítása',
-    byline: 'Írta: a <a href="/about/">Stroop Tester szerkesztősége</a>',
+    byline: 'Írta: <a href="/author/abdul-rehman-yasin/">Abdul Rehman Yasin</a>',
     published: 'Megjelent: {date}',
     updated: 'Frissítve: {date}',
     lastUpdated: 'Utoljára frissítve: {date}',
